@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bloxarchive/codes",
+	"version": "1.0.0",
+	"title": "Roblox Game Codes",
+	"category": "widgets",
+	"icon": "tickets-alt",
+	"description": "Working promo codes and rewards for a Roblox game, kept up to date by BloxArchive.",
+	"keywords": [ "roblox", "codes", "promo", "rewards", "games" ],
+	"textdomain": "bloxarchive-codes",
+	"attributes": {
+		"game": { "type": "string", "default": "" },
+		"gameName": { "type": "string", "default": "" },
+		"max": { "type": "integer", "default": 10 },
+		"locale": { "type": "string", "default": "" },
+		"theme": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ], "spacing": { "margin": true } },
+	"editorScript": "bloxarchive-codes-editor",
+	"style": "bloxarchive-codes"
+}
